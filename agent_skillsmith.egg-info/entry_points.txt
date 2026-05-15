@@ -1,0 +1,2 @@
+[console_scripts]
+skillsmith = skillsmith.cli:cli

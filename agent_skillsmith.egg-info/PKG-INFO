@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: agent-skillsmith
+Version: 0.1.0
+Summary: Forge, Validate, and Publish Agent Skills with Ease.
+Home-page: https://github.com/femirins/agent-skillsmith
+Author: Femirins
+License: MIT
+Keywords: agent skills cli automation
+Requires-Dist: click>=8.0.0
+Requires-Dist: PyYAML>=6.0.0
+Requires-Dist: Jinja2>=3.0.0
+Requires-Dist: requests>=2.0.0
+Requires-Dist: pytest>=7.0.0
+Dynamic: author
+Dynamic: home-page
+Dynamic: keywords
+Dynamic: license
+Dynamic: requires-dist
+Dynamic: summary
