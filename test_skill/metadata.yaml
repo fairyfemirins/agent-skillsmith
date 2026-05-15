@@ -1,0 +1,4 @@
+name: test_skill
+description: "A skill for python."
+framework: python
+author: Femirins
